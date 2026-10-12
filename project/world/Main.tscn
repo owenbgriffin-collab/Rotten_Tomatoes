@@ -1,3 +1,27 @@
 [gd_scene format=3 uid="uid://shl3ity42cc4"]
 
+[ext_resource type="PackedScene" uid="uid://6bv47b2il6od" path="res://objects/tomato.tscn" id="1_fomvs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0wqkn"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_uv0jf"]
+size = Vector3(100, 2, 100)
+
 [node name="Main" type="Node" unique_id=1692337427]
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=627134767]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=1798916046]
+shape = SubResource("BoxShape3D_0wqkn")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=636805418]
+mesh = SubResource("BoxMesh_uv0jf")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=321841536]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 34, 0)
+shadow_enabled = true
+
+[node name="Tomato" parent="." unique_id=1667427347 instance=ExtResource("1_fomvs")]
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=650093519]
