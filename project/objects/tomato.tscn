@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://6bv47b2il6od"]
 
+[ext_resource type="Script" uid="uid://b8r622aex2geg" path="res://objects/tomato.gd" id="1_ey1gt"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_x4lac"]
+
 [sub_resource type="SphereShape3D" id="SphereShape3D_0wqkn"]
+radius = 0.583367
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0wqkn"]
 albedo_color = Color(1, 0, 0, 1)
@@ -8,16 +13,14 @@ albedo_color = Color(1, 0, 0, 1)
 [sub_resource type="SphereMesh" id="SphereMesh_0wqkn"]
 material = SubResource("StandardMaterial3D_0wqkn")
 
-[node name="Tomato" type="Node" unique_id=1667427347]
+[node name="Tomato" type="RigidBody3D" unique_id=130119843]
+physics_material_override = SubResource("PhysicsMaterial_x4lac")
+script = ExtResource("1_ey1gt")
 
-[node name="Area3D" type="Area3D" parent="." unique_id=1811628067]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 50)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=2059326781]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2059326781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("SphereShape3D_0wqkn")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Area3D" unique_id=1478666751]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1478666751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 mesh = SubResource("SphereMesh_0wqkn")
-
-[node name="Camera3D" type="Camera3D" parent="Area3D" unique_id=1909265999]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.59573376, 1.8606644)

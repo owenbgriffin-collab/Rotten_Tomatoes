@@ -1,3 +1,43 @@
 [gd_scene format=3 uid="uid://ds118kladgmr2"]
 
-[node name="Slingshot" type="Node" unique_id=1347583472]
+[ext_resource type="Script" uid="uid://du4862mb12wim" path="res://slingshot/slingshot.gd" id="1_fjqjs"]
+[ext_resource type="PackedScene" uid="uid://6bv47b2il6od" path="res://objects/tomato.tscn" id="2_x4lac"]
+
+[node name="Slingshot" type="Node3D" unique_id=561458072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
+script = ExtResource("1_fjqjs")
+tomato_scene = ExtResource("2_x4lac")
+
+[node name="LeftArm" type="Marker3D" parent="." unique_id=2044606554]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 2, 0)
+
+[node name="RightArm" type="Marker3D" parent="." unique_id=864267907]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 2, 0)
+
+[node name="LaunchPoint" type="Marker3D" parent="." unique_id=1360052135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1685777857]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+radius = 0.25
+height = 1.0
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="." unique_id=2135527787]
+transform = Transform3D(0.70710677, -0.70710677, 0, 0.70710677, 0.70710677, 0, 0, 0, 1, -0.42186427, 1.1987859, 0)
+radius = 0.25
+height = 1.0
+
+[node name="CSGCylinder3D3" type="CSGCylinder3D" parent="." unique_id=741866591]
+transform = Transform3D(0.7071067, 0.7071067, 0, -0.7071067, 0.7071067, 0, 0, 0, 1, 0.42, 1.199, 0)
+radius = 0.25
+height = 1.0
+
+[node name="CSGCylinder3D4" type="CSGCylinder3D" parent="." unique_id=278600883]
+transform = Transform3D(0.9396925, 0.3420201, 0, -0.3420201, 0.9396925, 0, 0, 0, 1, 0.795112, 1.6499747, 0)
+radius = 0.25
+height = 1.0
+
+[node name="CSGCylinder3D5" type="CSGCylinder3D" parent="." unique_id=150897236]
+transform = Transform3D(0.9396925, -0.3420201, 0, 0.3420201, 0.9396925, 0, 0, 0, 1, -0.795, 1.65, 0)
+radius = 0.25
+height = 1.0
