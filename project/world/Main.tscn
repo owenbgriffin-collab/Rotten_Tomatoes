@@ -25,6 +25,14 @@ size = Vector3(100, 2, 100)
 [sub_resource type="BoxMesh" id="BoxMesh_uv0jf"]
 size = Vector3(100, 2, 100)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_uv0jf"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hyim0"]
+albedo_color = Color(0.34622645, 0.17752725, 0, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xdwgt"]
+material = SubResource("StandardMaterial3D_hyim0")
+
 [node name="Main" type="Node" unique_id=1692337427]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=671562416]
@@ -54,3 +62,81 @@ script = ExtResource("2_hyim0")
 [node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=425073320]
 transform = Transform3D(1, 0, 0, 0, 1, 1.1920929e-07, 0, -1.1920929e-07, 1, 0, 1.5957336, 2.8606644)
 current = true
+
+[node name="RigidBody3D" type="RigidBody3D" parent="." unique_id=1962106325]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D" unique_id=939670879]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+shape = SubResource("BoxShape3D_uv0jf")
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D" unique_id=1713947123]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_xdwgt")
+metadata/_edit_group_ = true
+
+[node name="RigidBody3D2" type="RigidBody3D" parent="." unique_id=1175887916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D2" unique_id=1488273681]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+shape = SubResource("BoxShape3D_uv0jf")
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D2" unique_id=301622020]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_xdwgt")
+metadata/_edit_group_ = true
+
+[node name="RigidBody3D3" type="RigidBody3D" parent="." unique_id=1767091633]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4, 2, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D3" unique_id=22728938]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+shape = SubResource("BoxShape3D_uv0jf")
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D3" unique_id=1223840104]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_xdwgt")
+metadata/_edit_group_ = true
+
+[node name="RigidBody3D4" type="RigidBody3D" parent="." unique_id=289748800]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 6, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D4" unique_id=196951880]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+shape = SubResource("BoxShape3D_uv0jf")
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D4" unique_id=2012829836]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_xdwgt")
+metadata/_edit_group_ = true
+
+[node name="RigidBody3D5" type="RigidBody3D" parent="." unique_id=1488913813]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 6, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D5" unique_id=700848605]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+shape = SubResource("BoxShape3D_uv0jf")
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D5" unique_id=2093537715]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_xdwgt")
+metadata/_edit_group_ = true
+
+[node name="RigidBody3D6" type="RigidBody3D" parent="." unique_id=1339125839]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 10, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RigidBody3D6" unique_id=1006899636]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+shape = SubResource("BoxShape3D_uv0jf")
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="RigidBody3D6" unique_id=1427261088]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, 0, 0, 0)
+mesh = SubResource("BoxMesh_xdwgt")
+metadata/_edit_group_ = true
