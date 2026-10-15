@@ -3,7 +3,7 @@ extends Node3D
 @export var follow := Vector3(0, 2, 8)
 @export var follow_speed := 5.0
 
-var target: RigidBody3D
+var target: Node3D
 
 func _process(delta):
 	if target == null:

@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://6bv47b2il6od" path="res://objects/tomato.tscn" id="2_x4lac"]
 
 [node name="Slingshot" type="Node3D" unique_id=561458072]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10)
 script = ExtResource("1_fjqjs")
 tomato_scene = ExtResource("2_x4lac")
 

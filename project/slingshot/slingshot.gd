@@ -8,6 +8,8 @@ var tomato : RigidBody3D
 var dragging := false
 var max_pull_distance := 3.5
 var force := 25.0
+var launched := false
+var return_tomato := false
 
 @onready var launch_point = $LaunchPoint
 
@@ -22,8 +24,9 @@ func spawn_tomato():
 	get_tree().current_scene.add_child(tomato)
 	tomato.global_position = launch_point.global_position
 	tomato.set ("freeze", true)
-	# Having camera follow tomato projectile
 	camera.target = tomato
+	launched = false
+	return_tomato = false
 	
 
 # Mouse input to launch tomato
@@ -42,6 +45,12 @@ func _input(event):
 
 # Mouse dragging mechanics
 func _process(_delta):
+	if launched and !return_tomato:
+		if tomato.linear_velocity.length() < 0.5:
+			return_tomato = true
+			camera.target = self
+			await get_tree().create_timer(1.5).timeout
+			spawn_tomato()
 	if not dragging:
 		return
 	var mouse_world_pos = get_mouse_world_position()
@@ -49,21 +58,22 @@ func _process(_delta):
 	if offset.length() > max_pull_distance:
 		offset = offset.normalized() * max_pull_distance
 	tomato.global_position = launch_point.global_position + offset
+	
 
 
 func launch_tomato():
 	var direction = launch_point.global_position - tomato.global_position
 	tomato.set ("freeze", false)
 	tomato.apply_central_impulse(direction * force)
-	tomato = null
+	launched = true
 
 
 # Creates the mouse drag area
 func get_mouse_world_position() -> Vector3:
-	var camera = get_viewport().get_camera_3d()
+	var camera2 = get_viewport().get_camera_3d()
 	var mouse_pos = get_viewport().get_mouse_position()
-	var ray_origin = camera.project_ray_origin(mouse_pos)
-	var ray_direction = camera.project_ray_normal(mouse_pos)
+	var ray_origin = camera2.project_ray_origin(mouse_pos)
+	var ray_direction = camera2.project_ray_normal(mouse_pos)
 	var plane = Plane(Vector3.UP, launch_point.global_position.y)
 	var hit = plane.intersects_ray(ray_origin, ray_direction)
 	if hit == null:
