@@ -1,6 +1,10 @@
 [gd_scene format=3 uid="uid://n2sv6uwfgct7"]
 
+<<<<<<< HEAD
 [ext_resource type="FontFile" uid="uid://cq1k6n8f7jnvc" path="res://font/isometra-regular.ttf" id="1_oerii"]
+=======
+[ext_resource type="FontFile" uid="uid://cq1k6n8f7jnvc" path="res://font/Isometra-Regular.ttf" id="1_oerii"]
+>>>>>>> 3243d3345a37c27eb1b41b497b81b9a18bd66cef
 
 [sub_resource type="Theme" id="Theme_jwc2f"]
 default_font = ExtResource("1_oerii")
