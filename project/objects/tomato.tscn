@@ -13,6 +13,15 @@ albedo_color = Color(1, 0, 0, 1)
 [sub_resource type="SphereMesh" id="SphereMesh_0wqkn"]
 material = SubResource("StandardMaterial3D_0wqkn")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uv0jf"]
+albedo_color = Color(0, 0.43137255, 0, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0wqkn"]
+material = SubResource("StandardMaterial3D_uv0jf")
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.1
+
 [node name="Tomato" type="RigidBody3D" unique_id=130119843]
 physics_material_override = SubResource("PhysicsMaterial_x4lac")
 script = ExtResource("1_ey1gt")
@@ -24,3 +33,45 @@ shape = SubResource("SphereShape3D_0wqkn")
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1478666751]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 mesh = SubResource("SphereMesh_0wqkn")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="." unique_id=870009322]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.18918407)
+shape = SubResource("SphereShape3D_0wqkn")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=1814166781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0.18918407)
+mesh = SubResource("SphereMesh_0wqkn")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="." unique_id=917364245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14270532, 1, 0)
+shape = SubResource("SphereShape3D_0wqkn")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="." unique_id=919416315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14270532, 1, 0)
+mesh = SubResource("SphereMesh_0wqkn")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="." unique_id=1601002227]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -0.20059639)
+shape = SubResource("SphereShape3D_0wqkn")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="." unique_id=852596302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -0.20059639)
+mesh = SubResource("SphereMesh_0wqkn")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="." unique_id=687674010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10813749, 1, 0)
+shape = SubResource("SphereShape3D_0wqkn")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="." unique_id=14483618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10813749, 1, 0)
+mesh = SubResource("SphereMesh_0wqkn")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="." unique_id=1885779550]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4569341, 0)
+mesh = SubResource("CylinderMesh_0wqkn")
+
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="." unique_id=704672513]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 1.5228941, -0.019781396)
+mesh = SubResource("CylinderMesh_0wqkn")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

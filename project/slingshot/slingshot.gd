@@ -10,6 +10,7 @@ var max_pull_distance := 3.5
 var force := 25.0
 var launched := false
 var return_tomato := false
+var tomato_moved := false
 
 @onready var launch_point = $LaunchPoint
 
@@ -45,12 +46,6 @@ func _input(event):
 
 # Mouse dragging mechanics
 func _process(_delta):
-	if launched and !return_tomato:
-		if tomato.linear_velocity.length() < 0.5:
-			return_tomato = true
-			camera.target = self
-			await get_tree().create_timer(1.5).timeout
-			spawn_tomato()
 	if not dragging:
 		return
 	var mouse_world_pos = get_mouse_world_position()
@@ -58,7 +53,6 @@ func _process(_delta):
 	if offset.length() > max_pull_distance:
 		offset = offset.normalized() * max_pull_distance
 	tomato.global_position = launch_point.global_position + offset
-	
 
 
 func launch_tomato():
@@ -79,4 +73,3 @@ func get_mouse_world_position() -> Vector3:
 	if hit == null:
 		return launch_point.global_position
 	return hit
-	
