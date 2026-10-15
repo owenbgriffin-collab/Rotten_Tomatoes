@@ -1,5 +1,10 @@
 [gd_scene format=3 uid="uid://n2sv6uwfgct7"]
 
+[ext_resource type="FontFile" uid="uid://cq1k6n8f7jnvc" path="res://font/Isometra-Regular.ttf" id="1_oerii"]
+
+[sub_resource type="Theme" id="Theme_jwc2f"]
+default_font = ExtResource("1_oerii")
+
 [node name="Hud" type="Control" unique_id=7610830]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +12,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = SubResource("Theme_jwc2f")
 
 [node name="EnemyCounter" type="Label" parent="." unique_id=1504329786]
 layout_mode = 1
