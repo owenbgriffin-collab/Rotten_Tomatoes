@@ -2,9 +2,61 @@
 
 [ext_resource type="Script" uid="uid://rcxevo4omuk" path="res://objects/enemy.gd" id="1_882u1"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_uv0jf"]
+[sub_resource type="SphereShape3D" id="SphereShape3D_882u1"]
+radius = 0.64
 
-[sub_resource type="BoxMesh" id="BoxMesh_xdwgt"]
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ao2q"]
+albedo_color = Color(0.7129224, 0.4731474, 0, 1)
+roughness = 0.45
+
+[sub_resource type="SphereMesh" id="SphereMesh_ve3w8"]
+material = SubResource("StandardMaterial3D_8ao2q")
+height = 0.35
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_xdwgt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uv0jf"]
+albedo_color = Color(0.23282483, 0.117677785, 0.05764208, 1)
+albedo_texture = SubResource("CanvasTexture_xdwgt")
+metallic = 1.0
+roughness = 0.75
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0wqkn"]
+material = SubResource("StandardMaterial3D_uv0jf")
+height = 0.25
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xdwgt"]
+albedo_color = Color(1, 0.73333335, 0, 1)
+metallic = 0.32
+roughness = 0.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_0wqkn"]
+material = SubResource("StandardMaterial3D_xdwgt")
+size = Vector3(1, 0.055, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0rac5"]
+albedo_color = Color(0, 1, 0, 1)
+metallic = 1.0
+roughness = 0.65
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_uv0jf"]
+material = SubResource("StandardMaterial3D_0rac5")
+height = 0.07
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7j4ao"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_0wqkn"]
+material = SubResource("StandardMaterial3D_7j4ao")
+radius = 0.25
+height = 0.5
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5iol3"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_uv0jf"]
+material = SubResource("StandardMaterial3D_5iol3")
+radius = 0.12
+height = 0.24
 
 [node name="Enemy" type="RigidBody3D" unique_id=426544021]
 contact_monitor = true
@@ -12,9 +64,42 @@ max_contacts_reported = 10
 script = ExtResource("1_882u1")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1509057535]
-shape = SubResource("BoxShape3D_uv0jf")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.39098835, 0)
+shape = SubResource("SphereShape3D_882u1")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1987508536]
-mesh = SubResource("BoxMesh_xdwgt")
+[node name="BottomBurgerBun" type="MeshInstance3D" parent="." unique_id=1987508536]
+mesh = SubResource("SphereMesh_ve3w8")
+
+[node name="TopBurgerBun" type="MeshInstance3D" parent="." unique_id=1871272324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.50179577, 0)
+mesh = SubResource("SphereMesh_ve3w8")
+
+[node name="Burger" type="MeshInstance3D" parent="." unique_id=435540696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.21889567, 0)
+mesh = SubResource("CylinderMesh_0wqkn")
+
+[node name="Cheese" type="MeshInstance3D" parent="." unique_id=2115333498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33671224, 0)
+mesh = SubResource("BoxMesh_0wqkn")
+
+[node name="Lettuce" type="MeshInstance3D" parent="." unique_id=1662307937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38515007, 0)
+mesh = SubResource("CylinderMesh_uv0jf")
+
+[node name="RightEye" type="MeshInstance3D" parent="." unique_id=899522888]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.33032548, 0.6521727, 0.07682443)
+mesh = SubResource("SphereMesh_0wqkn")
+
+[node name="Pupil" type="MeshInstance3D" parent="RightEye" unique_id=1259347988]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017750263, 0.049410462, 0.1662221)
+mesh = SubResource("SphereMesh_uv0jf")
+
+[node name="LeftEye" type="MeshInstance3D" parent="." unique_id=1781224305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3401658, 0.6521727, 0.07682443)
+mesh = SubResource("SphereMesh_0wqkn")
+
+[node name="Pupil" type="MeshInstance3D" parent="LeftEye" unique_id=163900472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017750263, 0.049410462, 0.1662221)
+mesh = SubResource("SphereMesh_uv0jf")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
