@@ -2,22 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://cq1k6n8f7jnvc"
-<<<<<<< HEAD
+uid="uid://8eed607428bt"
 path="res://.godot/imported/isometra-regular.ttf-9a0da4a39997a731c32666a6e8a436b7.fontdata"
 
 [deps]
 
 source_file="res://font/isometra-regular.ttf"
 dest_files=["res://.godot/imported/isometra-regular.ttf-9a0da4a39997a731c32666a6e8a436b7.fontdata"]
-=======
-path="res://.godot/imported/Isometra-Regular.ttf-b577534bcff553d62fe8b985efbc1d23.fontdata"
-
-[deps]
-
-source_file="res://font/Isometra-Regular.ttf"
-dest_files=["res://.godot/imported/Isometra-Regular.ttf-b577534bcff553d62fe8b985efbc1d23.fontdata"]
->>>>>>> 3243d3345a37c27eb1b41b497b81b9a18bd66cef
 
 [params]
 

@@ -53,9 +53,10 @@ mesh = SubResource("BoxMesh_uv0jf")
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 34, 0)
 shadow_enabled = true
 
-[node name="Slingshot" parent="." unique_id=1347583472 node_paths=PackedStringArray("camera") instance=ExtResource("1_gjxf3")]
+[node name="Slingshot" parent="." unique_id=1347583472 node_paths=PackedStringArray("camera", "hud") instance=ExtResource("1_gjxf3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 42)
 camera = NodePath("../CameraPivot")
+hud = NodePath("../Hud")
 
 [node name="CameraPivot" type="Node3D" parent="." unique_id=302605660]
 script = ExtResource("2_hyim0")

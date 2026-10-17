@@ -1,10 +1,7 @@
 [gd_scene format=3 uid="uid://n2sv6uwfgct7"]
 
-<<<<<<< HEAD
-[ext_resource type="FontFile" uid="uid://cq1k6n8f7jnvc" path="res://font/isometra-regular.ttf" id="1_oerii"]
-=======
-[ext_resource type="FontFile" uid="uid://cq1k6n8f7jnvc" path="res://font/Isometra-Regular.ttf" id="1_oerii"]
->>>>>>> 3243d3345a37c27eb1b41b497b81b9a18bd66cef
+[ext_resource type="FontFile" uid="uid://8eed607428bt" path="res://font/isometra-regular.ttf" id="1_oerii"]
+[ext_resource type="Script" uid="uid://i5clkmx5w3jy" path="res://world/hud.gd" id="2_ve3w8"]
 
 [sub_resource type="Theme" id="Theme_jwc2f"]
 default_font = ExtResource("1_oerii")
@@ -17,6 +14,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_jwc2f")
+script = ExtResource("2_ve3w8")
 
 [node name="EnemyCounter" type="Label" parent="." unique_id=1504329786]
 layout_mode = 1
@@ -29,7 +27,7 @@ layout_mode = 1
 offset_top = 23.0
 offset_right = 138.0
 offset_bottom = 46.0
-text = "Launches Left: XXX"
+text = "Launches left: XXX"
 
 [node name="Timer" type="Label" parent="." unique_id=164985484]
 layout_mode = 1
@@ -56,3 +54,51 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "<- Drag from here 
 to launch a tomato!"
+
+[node name="GameWon" type="ColorRect" parent="." unique_id=1490090039]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.14044744, 0.14044744, 0.14044744, 0.23137255)
+
+[node name="Label" type="Label" parent="GameWon" unique_id=974150641]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -10.5
+offset_right = 20.0
+offset_bottom = 10.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "You Won!"
+
+[node name="GameLost" type="ColorRect" parent="." unique_id=1702968952]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.117109306, 0.11710932, 0.117109306, 0.4)
+
+[node name="Label" type="Label" parent="GameLost" unique_id=714574463]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -10.5
+offset_right = 20.0
+offset_bottom = 10.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "You Lose"

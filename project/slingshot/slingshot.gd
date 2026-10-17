@@ -2,6 +2,7 @@ extends Node3D
 
 @export var tomato_scene : PackedScene
 @export var camera : Node3D
+@export var hud: Control
 
 # Launch variables
 var tomato : RigidBody3D
@@ -60,6 +61,7 @@ func launch_tomato():
 	tomato.set ("freeze", false)
 	tomato.apply_central_impulse(direction * force)
 	launched = true
+	hud.decrease_launches()
 
 
 # Creates the mouse drag area
