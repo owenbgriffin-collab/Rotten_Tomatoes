@@ -9,6 +9,9 @@ extends Control
 @onready var game_lost = $GameLost
 
 var launches_left := 0
+var enemies_left := 0
+var game_time := 0.0
+var timer_on := true
 
 
 func _ready():
@@ -18,6 +21,12 @@ func _ready():
 	game_lost.visible = false
 
 	update_launches()
+
+
+func _process(delta):
+	if timer_on:
+		game_time += delta
+		timer_label.text = "Time: %.1f" % game_time
 
 
 func update_launches():
@@ -35,3 +44,16 @@ func decrease_launches():
 
 func show_win():
 	game_won.visible = true
+	
+
+func set_enemy_count(count):
+	enemies_left = count
+	enemy_counter.text = "Enemies Left: %d" % count
+
+
+func enemy_defeated():
+	enemies_left -= 1
+	enemy_counter.text = "Enemies Left: %d" % enemies_left
+	if enemies_left <= 0:
+		timer_on = false
+		show_win()

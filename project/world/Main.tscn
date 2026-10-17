@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://shl3ity42cc4"]
 
 [ext_resource type="PackedScene" uid="uid://ds118kladgmr2" path="res://slingshot/slingshot.tscn" id="1_gjxf3"]
+[ext_resource type="Script" uid="uid://bidkxppoj4iqi" path="res://world/main.gd" id="1_spvjk"]
 [ext_resource type="Script" uid="uid://c44dac2taarur" path="res://objects/camera.gd" id="2_hyim0"]
 [ext_resource type="PackedScene" uid="uid://n2sv6uwfgct7" path="res://world/hud.tscn" id="3_4f7fj"]
+[ext_resource type="PackedScene" uid="uid://doki584o0p5mw" path="res://objects/enemy.tscn" id="5_cmo1i"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hyim0"]
 sky_top_color = Color(0.0138648385, 0.07406677, 0.14874052, 1)
@@ -35,6 +37,7 @@ albedo_color = Color(0.34622645, 0.17752725, 0, 1)
 material = SubResource("StandardMaterial3D_hyim0")
 
 [node name="Main" type="Node" unique_id=1692337427]
+script = ExtResource("1_spvjk")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=671562416]
 environment = SubResource("Environment_spvjk")
@@ -144,3 +147,6 @@ mesh = SubResource("BoxMesh_xdwgt")
 metadata/_edit_group_ = true
 
 [node name="Hud" parent="." unique_id=7610830 instance=ExtResource("3_4f7fj")]
+
+[node name="Enemy" parent="." unique_id=426544021 groups=["enemies"] instance=ExtResource("5_cmo1i")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.281843, 0)
