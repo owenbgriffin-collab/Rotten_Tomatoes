@@ -5,7 +5,7 @@ extends Control
 @onready var launch_counter = $LaunchCounter
 @onready var enemy_counter = $EnemyCounter
 @onready var timer_label = $Timer
-@onready var game_won = $GameWon
+@onready var game_won = $GameWon/Label
 @onready var game_lost = $GameLost
 
 var launches_left := 0
@@ -44,6 +44,10 @@ func decrease_launches():
 
 func show_win():
 	game_won.visible = true
+	game_won.text = ("YOU WIN!\n" +
+		"Time: %.1f seconds\n" +
+		"Launches left: %d"
+		) % [game_time, launches_left]
 	
 
 func set_enemy_count(count):
