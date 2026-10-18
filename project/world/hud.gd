@@ -1,11 +1,13 @@
 extends Control
 
+@export var return_title = "res://world/title.tscn"
 @export var max_launches := 5
 
 @onready var launch_counter = $LaunchCounter
 @onready var enemy_counter = $EnemyCounter
 @onready var timer_label = $Timer
-@onready var game_won = $GameWon/Label
+@onready var game_won = $GameWon
+@onready var game_won_stats = $GameWon/Label
 @onready var game_lost = $GameLost
 
 var launches_left := 0
@@ -18,6 +20,7 @@ func _ready():
 	launches_left = max_launches
 
 	game_won.visible = false
+	game_won_stats.visible = false
 	game_lost.visible = false
 
 	update_launches()
@@ -38,13 +41,15 @@ func decrease_launches():
 
 	update_launches()
 
-	if launches_left <= 0:
+	if launches_left <= 0 and enemies_left > 0:
 		game_lost.visible = true
+		timer_on = false
 
 
 func show_win():
 	game_won.visible = true
-	game_won.text = ("YOU WIN!\n" +
+	game_won_stats.visible = true
+	game_won_stats.text = ("YOU WIN!\n" +
 		"Time: %.1f seconds\n" +
 		"Launches left: %d"
 		) % [game_time, launches_left]
@@ -61,3 +66,11 @@ func enemy_defeated():
 	if enemies_left <= 0:
 		timer_on = false
 		show_win()
+
+
+func _on_play_again_button_pressed() -> void:
+	get_tree().reload_current_scene()
+
+
+func _on_title_screen_button_pressed() -> void:
+	get_tree().change_scene_to_file(return_title)

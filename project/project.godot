@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Rotten Tomatoes"
-run/main_scene="uid://shl3ity42cc4"
+run/main_scene="uid://c64fo8sc41fvc"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

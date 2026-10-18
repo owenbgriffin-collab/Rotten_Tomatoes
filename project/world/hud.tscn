@@ -71,13 +71,37 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -10.5
-offset_right = 20.0
-offset_bottom = 10.5
+offset_left = -51.0
+offset_top = -91.0
+offset_right = 51.0
+offset_bottom = -70.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_font_sizes/font_size = 25
 text = "You Won!"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameWon" unique_id=141794673]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -117.0
+offset_top = -313.0
+offset_right = 105.0
+offset_bottom = -251.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="PlayAgainButton" type="Button" parent="GameWon/VBoxContainer" unique_id=1597115831]
+layout_mode = 2
+text = "Play Again!"
+
+[node name="TitleScreenButton" type="Button" parent="GameWon/VBoxContainer" unique_id=1664444565]
+layout_mode = 2
+text = "Quit to Title Screen"
 
 [node name="GameLost" type="ColorRect" parent="." unique_id=1702968952]
 layout_mode = 1
@@ -89,16 +113,39 @@ grow_vertical = 2
 color = Color(0.117109306, 0.11710932, 0.117109306, 0.4)
 
 [node name="Label" type="Label" parent="GameLost" unique_id=714574463]
+layout_mode = 0
+offset_left = 465.0
+offset_top = 280.5
+offset_right = 687.0
+offset_bottom = 301.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "You Lose"
+horizontal_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameLost" unique_id=1425968838]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -10.5
-offset_right = 20.0
-offset_bottom = 10.5
+offset_left = -111.0
+offset_top = -43.5
+offset_right = 111.0
+offset_bottom = 43.5
 grow_horizontal = 2
 grow_vertical = 2
-text = "You Lose"
+
+[node name="PlayAgainButton" type="Button" parent="GameLost/VBoxContainer" unique_id=242036024]
+layout_mode = 2
+text = "Play Again!"
+
+[node name="TitleScreenButton" type="Button" parent="GameLost/VBoxContainer" unique_id=1603554162]
+layout_mode = 2
+text = "Quit to Title Screen"
+
+[connection signal="pressed" from="GameWon/VBoxContainer/PlayAgainButton" to="." method="_on_play_again_button_pressed"]
+[connection signal="pressed" from="GameWon/VBoxContainer/TitleScreenButton" to="." method="_on_title_screen_button_pressed"]
+[connection signal="pressed" from="GameLost/VBoxContainer/PlayAgainButton" to="." method="_on_play_again_button_pressed"]
+[connection signal="pressed" from="GameLost/VBoxContainer/TitleScreenButton" to="." method="_on_title_screen_button_pressed"]
