@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://rcxevo4omuk" path="res://objects/enemy.gd" id="1_882u1"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_882u1"]
-radius = 0.64
+radius = 0.428
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8ao2q"]
 albedo_color = Color(0.7129224, 0.4731474, 0, 1)

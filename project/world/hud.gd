@@ -1,7 +1,7 @@
 extends Control
 
 @export var return_title = "res://world/title.tscn"
-@export var max_launches := 5
+@export var max_launches := 6
 
 @onready var launch_counter = $LaunchCounter
 @onready var enemy_counter = $EnemyCounter
