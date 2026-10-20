@@ -7,10 +7,10 @@
 [ext_resource type="PackedScene" uid="uid://doki584o0p5mw" path="res://objects/enemy.tscn" id="5_cmo1i"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_hyim0"]
-sky_top_color = Color(0.0138648385, 0.07406677, 0.14874052, 1)
-sky_horizon_color = Color(0.25102246, 0.34624153, 0.28852028, 1)
-ground_bottom_color = Color(2.5268645e-07, 0.3206746, 0.015115848, 1)
-ground_horizon_color = Color(0.25102246, 0.34624153, 0.28852028, 1)
+sky_top_color = Color(1, 0.38039216, 0, 1)
+sky_horizon_color = Color(0.99999994, 0.061713345, 0.059541732, 1)
+ground_bottom_color = Color(1, 0.65882355, 0.13333334, 1)
+ground_horizon_color = Color(0.9372549, 0, 0, 1)
 energy_multiplier = 5.0
 
 [sub_resource type="Sky" id="Sky_4f7fj"]
@@ -18,6 +18,7 @@ sky_material = SubResource("ProceduralSkyMaterial_hyim0")
 
 [sub_resource type="Environment" id="Environment_spvjk"]
 background_mode = 2
+background_energy_multiplier = 0.3
 sky = SubResource("Sky_4f7fj")
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_ey1gt"]

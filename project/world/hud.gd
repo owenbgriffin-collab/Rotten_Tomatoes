@@ -18,11 +18,9 @@ var timer_on := true
 
 func _ready():
 	launches_left = max_launches
-
 	game_won.visible = false
 	game_won_stats.visible = false
 	game_lost.visible = false
-
 	update_launches()
 
 
@@ -38,7 +36,6 @@ func update_launches():
 
 func decrease_launches():
 	launches_left -= 1
-
 	update_launches()
 
 	if launches_left <= 0 and enemies_left > 0:
