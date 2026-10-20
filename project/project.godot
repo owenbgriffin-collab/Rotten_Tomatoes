@@ -13,7 +13,10 @@ config_version=5
 config/name="Rotten Tomatoes"
 run/main_scene="uid://c64fo8sc41fvc"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="res://icon.svg"
+
+[audio]
+
+buses/default_bus_layout="uid://dsxyndejq56op"
 
 [autoload]
 

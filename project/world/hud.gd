@@ -38,9 +38,11 @@ func decrease_launches():
 	launches_left -= 1
 	update_launches()
 
-	if launches_left <= 0 and enemies_left > 0:
-		game_lost.visible = true
-		timer_on = false
+	if launches_left <= 0:
+		await get_tree().create_timer(5.00).timeout
+		if enemies_left > 0:
+			game_lost.visible = true
+			timer_on = false
 
 
 func show_win():
