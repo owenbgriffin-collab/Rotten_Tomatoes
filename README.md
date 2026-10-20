@@ -23,3 +23,6 @@
 - Sound effects were made by using the sfxr LMMS plugin "https://www.drpetter.se/project_sfxr.html"
 
 - Overarching music made by danlucaz and published on "freesound" "https://freesound.org/people/danlucaz/sounds/588572/"
+
+- Title screen was made by me using "Krita" software "https://krita.org/en/"
+  
