@@ -15,8 +15,6 @@ func _process(delta):
 		target_position,
 		follow_speed * delta)
 		look_at(target.global_position, Vector3.UP)
-	
-	
 	if shake_time > 0:
 		shake_time -= delta
 		position.x += randf_range(-5, 5)

@@ -30,7 +30,7 @@ func spawn_tomato():
 	camera.target = tomato
 	launched = false
 	return_tomato = false
-	
+
 
 # Mouse input to launch tomato
 func _input(event):

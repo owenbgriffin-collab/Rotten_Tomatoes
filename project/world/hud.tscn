@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://n2sv6uwfgct7"]
 
-[ext_resource type="FontFile" uid="uid://8eed607428bt" path="res://font/isometra-regular.ttf" id="1_oerii"]
+[ext_resource type="FontFile" uid="uid://8eed607428bt" path="res://font/isometra_regular.ttf" id="1_ve3w8"]
 [ext_resource type="Script" uid="uid://i5clkmx5w3jy" path="res://world/hud.gd" id="2_ve3w8"]
 
 [sub_resource type="Theme" id="Theme_jwc2f"]
-default_font = ExtResource("1_oerii")
+default_font = ExtResource("1_ve3w8")
 
 [node name="Hud" type="Control" unique_id=7610830]
 layout_mode = 3
