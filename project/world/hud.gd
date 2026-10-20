@@ -9,6 +9,7 @@ extends Control
 @onready var game_won = $GameWon
 @onready var game_won_stats = $GameWon/Label
 @onready var game_lost = $GameLost
+@onready var label_helper = $Label
 
 var launches_left := 0
 var enemies_left := 0
@@ -73,3 +74,12 @@ func _on_play_again_button_pressed() -> void:
 
 func _on_title_screen_button_pressed() -> void:
 	get_tree().change_scene_to_file(return_title)
+
+
+func hide_helper():
+	label_helper.visible = false
+	
+
+func show_helper():
+	await get_tree().create_timer(3.00).timeout
+	label_helper.visible = true

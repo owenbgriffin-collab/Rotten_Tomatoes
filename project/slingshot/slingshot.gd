@@ -40,9 +40,11 @@ func _input(event):
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			if event.pressed:
 				dragging = true
+				hud.hide_helper()
 			else:
 				if dragging:
 					dragging = false
+					hud.show_helper()
 					launch_tomato()
 
 
