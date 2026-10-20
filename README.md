@@ -16,4 +16,6 @@
 
 - Font "Isometra-Regular" was made by Ben Dunkle and is under the Open Font License (OFL) "https://fonts.google.com/specimen/Isometra?preview.text=Enemies%20left:%20XXX&specimen.preview.text=Enemies+left:+XXX&preview.script=Latn"
 
--
+- Sound effects were made by using the sfxr LMMS plugin "https://www.drpetter.se/project_sfxr.html"
+
+- Overarching music made by danlucaz and published on "freesound" "https://freesound.org/people/danlucaz/sounds/588572/"
