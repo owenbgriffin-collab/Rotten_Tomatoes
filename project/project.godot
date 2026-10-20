@@ -14,10 +14,6 @@ config/name="Rotten Tomatoes"
 run/main_scene="uid://c64fo8sc41fvc"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
-[audio]
-
-buses/default_bus_layout="uid://dsxyndejq56op"
-
 [autoload]
 
 Music="*uid://bhfafjk3qxkeu"
