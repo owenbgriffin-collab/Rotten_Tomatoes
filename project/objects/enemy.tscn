@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://doki584o0p5mw"]
 
 [ext_resource type="Script" uid="uid://rcxevo4omuk" path="res://objects/enemy.gd" id="1_882u1"]
+[ext_resource type="AudioStream" uid="uid://d0mkt7mwbklcj" path="res://sounds/enemy_defeated.wav" id="2_7jlpp"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_882u1"]
 radius = 0.428
@@ -101,5 +102,10 @@ mesh = SubResource("SphereMesh_0wqkn")
 [node name="Pupil" type="MeshInstance3D" parent="LeftEye" unique_id=163900472]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017750263, 0.049410462, 0.1662221)
 mesh = SubResource("SphereMesh_uv0jf")
+
+[node name="DefeatedSound" type="AudioStreamPlayer" parent="." unique_id=982735041]
+stream = ExtResource("2_7jlpp")
+volume_db = -10.0
+pitch_scale = 0.52
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

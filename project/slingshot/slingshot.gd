@@ -14,6 +14,7 @@ var return_tomato := false
 var tomato_moved := false
 
 @onready var launch_point = $LaunchPoint
+@onready var launch_sound = $LaunchSound
 
 
 # Spawns once scene finished loading
@@ -61,6 +62,7 @@ func launch_tomato():
 	tomato.set ("freeze", false)
 	tomato.apply_central_impulse(direction * force)
 	launched = true
+	launch_sound.play()
 	hud.decrease_launches()
 
 

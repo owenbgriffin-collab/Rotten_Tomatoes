@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://du4862mb12wim" path="res://slingshot/slingshot.gd" id="1_fjqjs"]
 [ext_resource type="PackedScene" uid="uid://6bv47b2il6od" path="res://objects/tomato.tscn" id="2_x4lac"]
+[ext_resource type="AudioStream" uid="uid://ciaqqo6encnjs" path="res://sounds/launch_tomato.wav" id="3_myjcd"]
 
 [node name="Slingshot" type="Node3D" unique_id=561458072]
 script = ExtResource("1_fjqjs")
@@ -39,3 +40,7 @@ height = 1.0
 transform = Transform3D(0.9396925, -0.3420201, 0, 0.3420201, 0.9396925, 0, 0, 0, 1, -0.795, 1.65, 0)
 radius = 0.25
 height = 1.0
+
+[node name="LaunchSound" type="AudioStreamPlayer" parent="." unique_id=1356728841]
+stream = ExtResource("3_myjcd")
+volume_db = -10.0

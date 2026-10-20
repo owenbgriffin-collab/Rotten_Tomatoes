@@ -51,6 +51,9 @@ albedo_color = Color(0.34622645, 0.17752725, 0, 1)
 [sub_resource type="BoxMesh" id="BoxMesh_xdwgt"]
 material = SubResource("StandardMaterial3D_hyim0")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_xdwgt"]
+size = Vector3(50, 1, 80)
+
 [node name="Main" type="Node" unique_id=1692337427]
 script = ExtResource("1_spvjk")
 
@@ -243,11 +246,40 @@ metadata/_edit_group_ = true
 
 [node name="Hud" parent="." unique_id=7610830 instance=ExtResource("3_4f7fj")]
 
-[node name="Enemy" parent="." unique_id=426544021 groups=["enemies"] instance=ExtResource("5_cmo1i")]
+[node name="Enemies" type="Node" parent="." unique_id=1019515697]
+
+[node name="Enemy" parent="Enemies" unique_id=426544021 groups=["enemies"] instance=ExtResource("5_cmo1i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 12.281843, 0)
 
-[node name="Enemy2" parent="." unique_id=729336893 groups=["enemies"] instance=ExtResource("5_cmo1i")]
+[node name="Enemy2" parent="Enemies" unique_id=729336893 groups=["enemies"] instance=ExtResource("5_cmo1i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 8.281843, 0)
 
-[node name="Enemy3" parent="." unique_id=408825151 groups=["enemies"] instance=ExtResource("5_cmo1i")]
+[node name="Enemy3" parent="Enemies" unique_id=408825151 groups=["enemies"] instance=ExtResource("5_cmo1i")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 8.281843, 0)
+
+[node name="FrontWall" type="StaticBody3D" parent="." unique_id=591394035]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="FrontWall" unique_id=1547368750]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0, 25, -40)
+shape = SubResource("BoxShape3D_xdwgt")
+
+[node name="BackWall" type="StaticBody3D" parent="." unique_id=2040733749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 80)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BackWall" unique_id=1681355280]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0, 25, -40)
+shape = SubResource("BoxShape3D_xdwgt")
+
+[node name="LeftWall" type="StaticBody3D" parent="." unique_id=2039954597]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="LeftWall" unique_id=78417144]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0, 25, -40)
+shape = SubResource("BoxShape3D_xdwgt")
+
+[node name="RightWall" type="StaticBody3D" parent="." unique_id=595942627]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 80, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RightWall" unique_id=193521438]
+transform = Transform3D(1.9106855e-15, 4.371139e-08, 1, 1, -4.371139e-08, 0, 4.371139e-08, 1, -4.371139e-08, 0, 25, -40)
+shape = SubResource("BoxShape3D_xdwgt")
