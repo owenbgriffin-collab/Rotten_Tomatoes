@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://8eed607428bt"
-path="res://.godot/imported/isometra_regular.ttf-ed7d72b31aa249e884de75f440ab8b90.fontdata"
+path="res://.godot/imported/isometra_regular.ttf-d95ba1269af73ab1bc82391abc948f35.fontdata"
 
 [deps]
 
-source_file="res://font/isometra_regular.ttf"
-dest_files=["res://.godot/imported/isometra_regular.ttf-ed7d72b31aa249e884de75f440ab8b90.fontdata"]
+source_file="res://world/isometra_regular.ttf"
+dest_files=["res://.godot/imported/isometra_regular.ttf-d95ba1269af73ab1bc82391abc948f35.fontdata"]
 
 [params]
 

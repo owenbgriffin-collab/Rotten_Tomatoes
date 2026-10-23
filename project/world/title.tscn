@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c64fo8sc41fvc"]
 
-[ext_resource type="FontFile" uid="uid://8eed607428bt" path="res://font/isometra_regular.ttf" id="1_a2kbo"]
+[ext_resource type="FontFile" uid="uid://8eed607428bt" path="res://world/isometra_regular.ttf" id="1_a2kbo"]
 [ext_resource type="Script" uid="uid://dctvm0m5tvnjk" path="res://world/title.gd" id="1_mcnky"]
 [ext_resource type="PackedScene" uid="uid://shl3ity42cc4" path="res://world/main.tscn" id="2_lp2bs"]
 [ext_resource type="Texture2D" uid="uid://edy21uniryi6" path="res://world/rotten_tomatoes_title_screen.png" id="3_etir8"]
