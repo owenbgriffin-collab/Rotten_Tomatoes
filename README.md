@@ -5,7 +5,7 @@
 - I also used what I learned from completing Godot's 3D "Your first 3D game" tutorial.
   https://docs.godotengine.org/en/stable/getting_started/first_3d_game/index.html
 
-# Rotten Tomtoes
+# Rotten Tomatoes
 
 - Welcome to "Rotten Tomatoes!" where the goal is simple. Knock down the boxes to defeat the enemies!
 - You, rotten tomato, win by having all enemies defeated, but you only have a certain number of tries.
@@ -23,3 +23,6 @@
 - Sound effects were made by using the sfxr LMMS plugin "https://www.drpetter.se/project_sfxr.html"
 
 - Overarching music made by danlucaz and published on "freesound" "https://freesound.org/people/danlucaz/sounds/588572/"
+
+- Title screen was made by me using "Krita" software "https://krita.org/en/"
+  
