@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bhfafjk3qxkeu"]
 
-[ext_resource type="AudioStream" uid="uid://cxyo341hsv3no" path="res://sounds/wild_west_2.wav" id="1_2u55f"]
+[ext_resource type="AudioStream" uid="uid://cxyo341hsv3no" path="res://world/wild_west_2.wav" id="1_43fsd"]
 
 [node name="Music" type="AudioStreamPlayer" unique_id=2106183785]
-stream = ExtResource("1_2u55f")
+stream = ExtResource("1_43fsd")
 volume_db = -10.0
 autoplay = true

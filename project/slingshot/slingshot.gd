@@ -1,10 +1,10 @@
+## Controls camera movement and screen effects.
 extends Node3D
 
 @export var tomato_scene : PackedScene
 @export var camera : Node3D
 @export var hud: Control
 
-# Launch variables
 var tomato : RigidBody3D
 var dragging := false
 var max_pull_distance := 3.5
@@ -17,7 +17,7 @@ var tomato_moved := false
 @onready var launch_sound = $LaunchSound
 
 
-# Spawns once scene finished loading
+## Spawns object once the scene finished loading.
 func _ready() -> void:
 	call_deferred("spawn_tomato")
 
@@ -32,7 +32,7 @@ func spawn_tomato():
 	return_tomato = false
 
 
-# Mouse input to launch tomato
+## Mouse input to launch tomato.
 func _input(event):
 	if tomato == null:
 		return
@@ -48,7 +48,7 @@ func _input(event):
 					launch_tomato()
 
 
-# Mouse dragging mechanics
+## Mouse dragging mechanics
 func _process(_delta):
 	if not dragging:
 		return
@@ -68,7 +68,7 @@ func launch_tomato():
 	hud.decrease_launches()
 
 
-# Creates the mouse drag area
+## Converts mouse position to a point to launch from.
 func get_mouse_world_position() -> Vector3:
 	var camera2 = get_viewport().get_camera_3d()
 	var mouse_pos = get_viewport().get_mouse_position()

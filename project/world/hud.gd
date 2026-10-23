@@ -38,7 +38,6 @@ func update_launches():
 func decrease_launches():
 	launches_left -= 1
 	update_launches()
-
 	if launches_left <= 0:
 		await get_tree().create_timer(5.00).timeout
 		if enemies_left > 0:

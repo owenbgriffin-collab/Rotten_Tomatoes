@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cxyo341hsv3no"
-path="res://.godot/imported/wild_west_2.wav-15d81273769e9f1c5eb75f5ce81f98dc.sample"
+path="res://.godot/imported/wild_west_2.wav-6053e43ff8afd3a1ba192fba454febcb.sample"
 
 [deps]
 
-source_file="res://sounds/wild_west_2.wav"
-dest_files=["res://.godot/imported/wild_west_2.wav-15d81273769e9f1c5eb75f5ce81f98dc.sample"]
+source_file="res://world/wild_west_2.wav"
+dest_files=["res://.godot/imported/wild_west_2.wav-6053e43ff8afd3a1ba192fba454febcb.sample"]
 
 [params]
 

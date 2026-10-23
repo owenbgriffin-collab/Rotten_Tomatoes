@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://ciaqqo6encnjs"
-path="res://.godot/imported/launch_tomato.wav-e60070e20c79b2651bca86f4333166e5.sample"
+path="res://.godot/imported/launch_tomato.wav-b56cdee2869618232d5340184a4bb264.sample"
 
 [deps]
 
-source_file="res://sounds/launch_tomato.wav"
-dest_files=["res://.godot/imported/launch_tomato.wav-e60070e20c79b2651bca86f4333166e5.sample"]
+source_file="res://slingshot/launch_tomato.wav"
+dest_files=["res://.godot/imported/launch_tomato.wav-b56cdee2869618232d5340184a4bb264.sample"]
 
 [params]
 

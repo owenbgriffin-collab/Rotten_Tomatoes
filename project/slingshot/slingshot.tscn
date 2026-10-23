@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://du4862mb12wim" path="res://slingshot/slingshot.gd" id="1_fjqjs"]
 [ext_resource type="PackedScene" uid="uid://6bv47b2il6od" path="res://objects/tomato.tscn" id="2_x4lac"]
-[ext_resource type="AudioStream" uid="uid://ciaqqo6encnjs" path="res://sounds/launch_tomato.wav" id="3_myjcd"]
+[ext_resource type="AudioStream" uid="uid://ciaqqo6encnjs" path="res://slingshot/launch_tomato.wav" id="3_myjcd"]
 
 [node name="Slingshot" type="Node3D" unique_id=561458072]
 script = ExtResource("1_fjqjs")
